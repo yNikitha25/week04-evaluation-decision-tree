@@ -1,0 +1,2 @@
+Sheet 3 walkthrough was not reproduced: no Sheet 3 source code, sample data, or instructions were present in the workspace when this project was created.
+Provide those materials to complete a faithful reproduction.

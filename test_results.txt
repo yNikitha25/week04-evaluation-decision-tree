@@ -1,0 +1,4 @@
+Command: python -m pytest -q
+Result: 9 passed in 31.98 seconds
+Cases covered: empty input; single input; zero and negative values; duplicate values; invalid shapes and row counts; missing/non-finite input; Wine split row totals.
+Warnings: pytest emitted a third-party AnyIO deprecation warning and could not create its optional cache directory under the managed workspace. These did not affect test execution; all tests passed.

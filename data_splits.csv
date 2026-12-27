@@ -1,0 +1,4 @@
+split,rows,class_counts
+training,106,"{0: 35, 1: 42, 2: 29}"
+development,36,"{0: 12, 1: 14, 2: 10}"
+test,36,"{0: 12, 1: 15, 2: 9}"

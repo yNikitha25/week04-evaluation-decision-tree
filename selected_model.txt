@@ -1,0 +1,2 @@
+Best parameters: {'tree__max_depth': 4, 'tree__min_samples_leaf': 1}
+Best mean 5-fold training CV macro F1: 0.970873

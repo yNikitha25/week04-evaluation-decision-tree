@@ -1,0 +1,7 @@
+Selected parameters: max_depth=4, min_samples_leaf=1
+Test metrics (held-out test set used only here):
+test_accuracy: 0.972222
+test_macro_precision: 0.974359
+test_macro_recall: 0.977778
+test_macro_f1: 0.975172
+Test misclassification(s) (position within held-out test rows, actual class id, predicted class id): [(4, 1, 0)]

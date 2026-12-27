@@ -1,0 +1,7 @@
+Synthetic regression metrics
+MAE: 0.100619
+MSE: 0.012358
+RMSE: 0.111168
+R-squared: 0.999761
+Actual: [25.45  7.9  18.1 ]
+Predicted: [25.5345  8.0649 18.0475]

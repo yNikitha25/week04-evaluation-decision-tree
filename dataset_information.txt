@@ -1,0 +1,6 @@
+Dataset: .. _wine_dataset:
+Rows: 178
+Columns/features: 13
+Features: ['alcohol', 'malic_acid', 'ash', 'alcalinity_of_ash', 'magnesium', 'total_phenols', 'flavanoids', 'nonflavanoid_phenols', 'proanthocyanins', 'color_intensity', 'hue', 'od280/od315_of_diluted_wines', 'proline']
+Target classes: [np.str_('class_0'), np.str_('class_1'), np.str_('class_2')]
+Missing values: 0
